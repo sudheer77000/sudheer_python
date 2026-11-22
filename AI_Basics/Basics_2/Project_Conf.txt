@@ -157,3 +157,13 @@ langchain[mcp]
 # =========================
 a2a-sdk[http-server]>=1.0
 starlette
+
+# =========================
+# Guardrails
+# =========================
+guardrails-ai==0.11.0
+guardrails-ai-profanity-free
+guardrails-ai-toxic-language
+guardrails-ai-detect-pii
+guardrails-ai-regex-match
+guardrails-ai-detect-jailbreak
