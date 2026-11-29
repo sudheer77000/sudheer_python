@@ -1,0 +1,177 @@
+
+# ============================================================
+# Python Compatibility: 3.11.15
+# Recommended: Python >=3.11,<3.12
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# =========================
+# ML / NLP
+# =========================
+numpy>=1.26,<2.0
+scipy>=1.11,<1.14
+scikit-learn==1.6.1
+rank-bm25==0.2.2
+sentence-transformers==2.7.0
+gensim==4.3.2
+torch>=2.4.0,<2.6
+torchvision>=0.19.0,<0.21
+transformers==4.46.3
+datasets>=2.19.0,<4
+pillow>=10.2.0
+mteb
+accelerate==0.34.2
+bitsandbytes
+faiss-cpu
+nltk
+pandas
+pytesseract
+
+# =========================
+# LangChain
+# =========================
+langchain
+langchain-community
+langchain-google-genai
+langchain-openai
+langchain-groq
+langchain-openrouter
+langchain-huggingface
+langchain-anthropic
+langchain-ollama
+langchain-experimental
+langchain-chroma
+langchain-pinecone
+langchain-qdrant
+langchain-tavily
+langchain-sarvam
+langchain-cerebras
+deepagents
+
+# =========================
+# LangGraph
+# =========================
+langgraph
+langgraph-checkpoint-sqlite
+langgraph-cli[inmem]
+langmem
+
+# =========================
+# Agents
+# =========================
+crewai
+
+# =========================
+# Vector DB / Retrieval
+# =========================
+pinecone
+qdrant-client
+
+# =========================
+# Google / LLM SDKs
+# =========================
+google-genai
+groq
+llama-parse
+llama-cloud>=1.0
+cursor-sdk
+typesafe-sdk
+google-api-python-client
+dw-cli
+autobatcher
+
+# =========================
+# Documents / PDF
+# =========================
+pypdf
+python-docx
+docx2txt
+unstructured
+markdown
+pymupdf
+pdfplumber
+docling
+beautifulsoup4
+jq
+pageindex
+
+# =========================
+# Data / Utilities
+# =========================
+openpyxl
+tabulate
+pyyaml
+requests
+python-dotenv
+ddgs
+wikipedia
+arxiv
+ipykernel
+youtube-transcript-api
+rich
+psutil
+reportlab
+
+# =========================
+# Web / API
+# =========================
+fastapi
+uvicorn[standard]
+httpx
+python-multipart
+
+# =========================
+# Database
+# =========================
+pymysql
+sqlalchemy
+sqlmodel
+
+# =========================
+# Authentication / Payments
+# =========================
+stripe
+passlib==1.7.4
+bcrypt==4.0.1
+python-jose[cryptography]
+
+# =========================
+# UI
+# =========================
+streamlit==1.41.1
+
+# =========================
+# Validation
+# =========================
+pydantic>=2.7,<3
+
+# =========================
+# MCP
+# =========================
+mcp
+fastmcp
+langchain[mcp]
+
+# =========================
+# A2A
+# =========================
+a2a-sdk[http-server]>=1.0
+starlette
+
+# =========================
+# Guardrails
+# =========================
+guardrails-ai==0.11.0
+pydantic==2.13.4
+openai==2.41.0
+python-dotenv==1.2.2
+guardrails-ai-profanity-free==0.1.0
+alt-profanity-check==1.9.1
+detoxify==0.5.4
+guardrails-ai-toxic-language==0.0.2
+nltk==3.9.4
+guardrails-ai-detect-jailbreak==0.1.6
+guardrails-ai-detect-pii==0.0.6
+presidio-analyzer==2.2.366
+presidio-anonymizer==2.2.366
+spacy==3.8.14
