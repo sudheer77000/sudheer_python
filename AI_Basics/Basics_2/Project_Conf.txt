@@ -1,28 +1,28 @@
 
 # ============================================================
-# Python Compatibility: 3.11.15
-# Recommended: Python >=3.11,<3.12
-# Install: pip install -r requirements.txt
+# Python Compatibility: 3.12.x
+# Recommended: Python >=3.12,<3.13
+# Install: pip install -r Project_Conf_py312.txt
 #
-# Conflicts fixed (2026-11-26, checked with uv for 3.11.15 / Windows x64):
-#   scikit-learn 1.6.1 -> 1.9.1   : alt-profanity-check 1.9.1 pins scikit-learn==1.9.1
-#   transformers 4.46.3 -> >=4.48 : detoxify 0.5.4 needs transformers>=4.48
-#   torch <2.6 -> >=2.6,<2.10     : transformers>=4.50 refuses .bin weights on torch<2.6
-#   torchvision -> >=0.21,<0.25   : must match torch
-#   nltk, python-dotenv, pydantic : duplicates removed (pinned once, under Guardrails)
-#   crewai resolves to 1.x        : crewai 0.x pins litellm==1.74.9, guardrails needs >=1.82.5
-# Original file: Project_Conf.txt.bak
+# Ported from Project_Conf.txt (3.11.15 / Windows x64, 2026-12-19):
+#   scipy cap 1.14 -> <1.16     : 1.14+ ships cp312 wheels on Windows
+#   gensim 4.3.2 -> >=4.3.3      : 4.3.3+ documents Python 3.12 support
+#   cursor-sdk kept              : local bridge needs Python >=3.12 (os.get_blocking)
+#   crewai unpinned on 3.12        : uv resolves ~0.95; crewai>=1.0 conflicts with deepeval==4.3.2
+#   Other pins unchanged unless noted below; resolve with:
+#     uv pip install -r Project_Conf_py312.txt --python 3.12
+# Original: Project_Conf.txt / Project_Conf.txt.bak
 # ============================================================
 
 # =========================
 # ML / NLP
 # =========================
 numpy>=1.26,<2.0
-scipy>=1.11,<1.14
+scipy>=1.13,<1.16
 scikit-learn==1.9.1
 rank-bm25==0.2.2
 sentence-transformers==2.7.0
-gensim==4.3.2
+gensim>=4.3.3,<4.4
 torch>=2.6,<2.10
 torchvision>=0.21,<0.25
 transformers>=4.48,<5
@@ -34,6 +34,7 @@ bitsandbytes
 faiss-cpu
 pandas
 pytesseract
+jiter >=0.6.1,<0.15
 
 # =========================
 # LangChain
@@ -82,7 +83,7 @@ google-genai
 groq
 llama-parse
 llama-cloud>=1.0
-cursor-sdk
+cursor-sdk>=1.6.1
 typesafe-sdk
 google-api-python-client
 dw-cli
@@ -164,8 +165,8 @@ starlette
 # Guardrails (also the single pins for pydantic, nltk, python-dotenv)
 # =========================
 guardrails-ai==0.11.0
-pydantic==2.13.4
-openai==2.41.0
+pydantic==2.12.5
+openai>=2.45.0,<3.0.0
 python-dotenv==1.2.2
 guardrails-ai-profanity-free==0.1.0
 alt-profanity-check==1.9.1
